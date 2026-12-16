@@ -152,7 +152,7 @@ no fact.
 go get github.com/kjkrol/ceremony
 ```
 
-Requires Go 1.27.
+Requires Go 1.27.5 or newer.
 
 ## Licence
 
