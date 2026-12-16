@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0
+
+- goke v3.9.1. A save written with goke before v3.7.0 is refused, with no migration. A component
+  holding a string, or a type marshalling itself, no longer risks losing its value when its
+  entity moves while the GC is marking. The entities left after a partial removal or migration
+  stand in another order. A goke column given to a second query, factory or editor at another
+  position panics as it is built.
+- `github.com/kjkrol/uid` v1.3.1. Go 1.27.5 is the oldest version supported, up from 1.27.1.
+
 ## v0.3.3
 
 - goke v3.6.1 and `github.com/kjkrol/uid` v1.3.0: uid's v1.2.0 was tagged by mistake from code
